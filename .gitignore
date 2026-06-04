@@ -104,6 +104,11 @@ coverage.xml
 output/*.html
 output/*/index.html
 
+# Scraped output
+output/valle_lili/
+output/valle_lili_test/
+output/valledellili/
+
 # Sphinx
 docs/_build
 public/
